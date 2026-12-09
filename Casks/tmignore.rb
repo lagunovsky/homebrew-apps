@@ -1,6 +1,6 @@
 cask "tmignore" do
-  version "0.1.0"
-  sha256 :no_check
+  version "0.2.0"
+  sha256 "a18087d3f1fe2401c615b421000d650532c23a0f5220143595b2410126ad5a7f"
 
   url "https://github.com/lagunovsky/tmignore/releases/download/v#{version}/TMIgnore-#{version}.dmg"
   name "TMIgnore"
