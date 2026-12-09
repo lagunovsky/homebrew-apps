@@ -13,7 +13,7 @@ cask "tmignore" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "TMIgnore.app"
   binary "#{appdir}/TMIgnore.app/Contents/Helpers/tmignore"

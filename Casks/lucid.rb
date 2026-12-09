@@ -4,7 +4,7 @@ cask "lucid" do
 
   url "https://github.com/lagunovsky/lucid/releases/download/v#{version}/Lucid-#{version}.dmg"
   name "Lucid"
-  desc "Menu bar app that keeps your Mac awake, even with the lid closed"
+  desc "Menu bar app that keeps the computer awake, even with the lid closed"
   homepage "https://github.com/lagunovsky/lucid"
 
   livecheck do
@@ -13,12 +13,12 @@ cask "lucid" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Lucid.app"
 
-  uninstall quit:      "com.lagunovsky.lucid",
-            launchctl: "com.lagunovsky.lucid.helper"
+  uninstall launchctl: "com.lagunovsky.lucid.helper",
+            quit:      "com.lagunovsky.lucid"
 
   zap trash: [
     "~/Library/Caches/com.lagunovsky.lucid",
